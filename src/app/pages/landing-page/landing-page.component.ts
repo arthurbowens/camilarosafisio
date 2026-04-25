@@ -213,13 +213,6 @@ import { landingPageContent } from './landing-page.content';
         </div>
       </footer>
 
-      <div class="fixed bottom-4 left-4 right-4 z-50 md:hidden">
-        <app-cta-button
-          [label]="content.finalCta.buttonText"
-          [phone]="content.whatsappPhone"
-          [message]="content.whatsappMessage"
-        />
-      </div>
     </div>
   `
 })
