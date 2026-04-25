@@ -1,0 +1,37 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#065f46"/>
+    </linearGradient>
+    <linearGradient id="shape" x1="260" y1="150" x2="980" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34d399" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#6ee7b7" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="700" rx="32" fill="url(#bg)"/>
+  <circle cx="1040" cy="120" r="190" fill="#34d399" fill-opacity="0.18"/>
+  <circle cx="180" cy="620" r="210" fill="#6ee7b7" fill-opacity="0.14"/>
+
+  <rect x="90" y="100" width="1020" height="500" rx="28" fill="white" fill-opacity="0.09"/>
+  <path d="M260 520C350 410 420 350 500 330C580 310 655 330 730 390C805 450 885 470 980 420V560H260V520Z" fill="url(#shape)"/>
+
+  <text x="130" y="210" fill="#ecfeff" font-family="Arial, sans-serif" font-size="34" font-weight="700">
+    Espaço para imagem ou vídeo do curso
+  </text>
+  <text x="130" y="260" fill="#a7f3d0" font-family="Arial, sans-serif" font-size="24">
+    Substitua este arquivo em /public/assets
+  </text>
+
+  <rect x="130" y="320" width="410" height="170" rx="22" fill="white" fill-opacity="0.14"/>
+  <circle cx="232" cy="404" r="46" fill="#34d399" fill-opacity="0.75"/>
+  <polygon points="220,378 220,430 260,404" fill="white"/>
+
+  <text x="300" y="396" fill="white" font-family="Arial, sans-serif" font-size="24" font-weight="600">
+    Demonstração prática
+  </text>
+  <text x="300" y="430" fill="#d1fae5" font-family="Arial, sans-serif" font-size="18">
+    Avaliação e conduta clínica
+  </text>
+</svg>
